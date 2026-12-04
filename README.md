@@ -32,7 +32,8 @@ I'm a QA Engineer focused on building reliable software through manual testing, 
 
 | Project | Description |
 |---|---|
-| [**OrangeHRM Manual QA**](https://github.com/danielbxs/orangehrm-manual-qa) | End-to-end manual QA: test plan, 100+ test cases, 8 critical defects documented in Jira/Zephyr Scale |
+| [**QA Suite With AI and Playwright MCP**](https://github.com/danielbxs/qa-playwright-mcp) | Risk-based QA suite with Playwright UI/API tests, Playwright MCP exploration, and AI-assisted testing of an appointment booking app. |
+| [**OrangeHRM Manual QA**](https://github.com/danielbxs/orangehrm-manual-qa) | End-to-end manual QA: test plan, 100+ test cases, 8 critical defects documented in Jira/Zephyr Scale. |
 | [**Playwright Automation Framework**](https://github.com/danielbxs/saucedemo-playwright-framework) | TypeScript + Page Object Model framework with 40+ tests, GitHub Actions CI, and 100% critical path coverage |
 | [**Restful Booker API Test Suite**](https://github.com/danielbxs/rb-api-test-suite) | 30+ Postman tests covering auth, CRUD, and schema validation. Automated with Newman in GitHub Actions |
 | [**k6 Performance Testing**](https://github.com/danielbxs/k6-performance-testing) | API performance test suite featuring reusable k6 scripts, functional checks, thresholds, and GitHub Actions integration. |
